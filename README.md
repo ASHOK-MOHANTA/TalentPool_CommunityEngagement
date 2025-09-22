@@ -87,4 +87,24 @@ TalentPool_CommunityEngagement/
 - cd backend
 - npm install
 - npm run dev
+------------------
+## Create a .env file with:
+- PORT=5000
+- MONGO_URI=your_mongodb_connection
+- JWT_SECRET=your_secret_key
+  ----------------
+## Frontend Setup
+- cd frontend
+- npm install
+- npm run dev
+## 🤝 Contributing
 
+- Fork the repository
+
+- Create a feature branch (git checkout -b feature-name)
+
+- Commit changes (git commit -m "Add new feature")
+
+- Push to branch (git push origin feature-name)
+
+- Open a Pull Request
