@@ -19,6 +19,9 @@ The scope of TalentPool is to provide a platform where individuals can showcase 
   - **Team members **  
   - **Assigned tasks**
   - **Create Project**
+  <img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/58bf587d-b3db-42d3-aef7-08fa71fcc068" />
+  <img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/a76dcd9a-4ecd-4cfb-ba60-b176a0bf57f2" />
+  <img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/d5284c45-792c-40d0-bd06-c52895665ab9" />
 
 ### 💬 Real-Time Communication
 - **Project-based chat** with **Socket.io**.
